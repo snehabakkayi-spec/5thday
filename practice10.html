@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <STyle> 
+    
+    .container{
+        display: grid;
+        grid-template-columns: 1fx 1fx 1fx;
+        gap: 10px;
+        display: inline-block;
+        padding:10px ;
+        display: flex;
+        justify-content: space-around;
+
+    }
+     
+
+       .card{
+            background-color: rgb(207, 213, 219);
+            border-radius: 10px ;
+            text-align: center;
+            border: 4px solid black;
+            padding: 20px;
+            box-shadow: 0 4px 10px;
+            border-top: 4px solid black;
+            width: 250px;
+            transition:0.5s  ;
+        }
+        .card:hover{
+            border-radius: 0 8px 20px rgb(209, 55, 55);
+            translate: 20px;
+            background-color: blueviolet;
+
+        }
+        .sne{
+            text-align: center;
+        }
+        @media(max-width:600px){
+            .container{
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+       
+       
+      
+
+    </STyle>
+</head>
+<body>
+    <H1 class="sne">OUR COURSES</H1>
+   <div class="container">
+       <div class="card " style="border-top: 10px solid blue;">
+        <h1>Basic</h1>
+        <p>₹999</p>
+        <p>HTML</p>
+        <button class="sneh" style=" background-color: blue; color: white;">Enroll</button>
+    </div>
+     <div class="card " style="border-top: 10px solid green;">
+        <h1>Standrd</h1>
+        <p>₹1,999</p>
+        <p>HTML +CSS</p>
+        <button  class="sneh" style=" background-color: blue; color: white; ">Enroll</button>
+    </div>
+     <div class="card "  style="border-top: 10px solid  orange">
+        <h1>Premium</h1>
+        <p>₹2,999</p>
+        <p>HTML+CSS+JS</p>
+        <button  class="sneh" style=" background-color: blue; color: white;">Enroll</button>
+    </div>
+  
+   </div>
+    
+</body>
+</html>
